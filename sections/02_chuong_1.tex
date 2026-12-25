@@ -1,0 +1,64 @@
+\chapter{[TÊN CHƯƠNG 1]}
+
+[Đoạn văn mở đầu của chương.] Trích dẫn tài liệu tham khảo dùng dấu ngoặc vuông theo thứ tự xuất hiện như \cite{prialnik2000} hoặc \cite{prialnik2000,romani2022}. Ký hiệu vật lý viết nghiêng kèm chỉ số trên/dưới như khối lượng Mặt Trời $M_\odot$, hệ thức $E = mc^2$; số liệu dùng dấu phẩy thập phân và dấu chấm phân tách hàng nghìn, ví dụ $2{,}8 \times 10^{14}\text{ g/cm}^3$. Chú thích ngắn ở cuối trang đặt bằng lệnh footnote\footnote{Ví dụ chú thích cuối trang (footnote), tự động đánh số liên tục.}.
+
+\section{[Tên mục cấp 2]}
+
+Danh sách ý song song trình bày bằng dấu gạch đầu dòng như sau:
+\begin{itemize}
+    \item \textbf{[Ý 1]:} Mô tả ngắn gọn khái niệm hoặc giả thuyết \cite{prialnik2000}.
+    \item \textbf{[Ý 2]:} Mô tả cơ chế vật lý hoặc kết quả quan sát \cite{romani2022}.
+    \item \textbf{[Ý 3]:} Ghi chú giới hạn hoặc sai số đo đạc \cite{nasa_basics}.
+\end{itemize}
+
+Hình ảnh được đánh số theo chương và chú thích đặt phía dưới hình, có ghi rõ nguồn nếu lấy từ tài liệu bên ngoài (xem Hình~\ref{fig:mau1}).
+
+\begin{figure}[H]
+    \centering
+    \khunghinhmau
+    % Khi có ảnh thật, xóa dòng \khunghinhmau và bỏ dấu % ở dòng dưới:
+    % \includegraphics[width=0.72\textwidth]{images/ten_hinh.png}
+    \caption{[Mô tả nội dung hình]. Nguồn: [Tác giả/Cơ quan, năm].}
+    \label{fig:mau1}
+\end{figure}
+
+\clearpage
+\section{[Tên mục cấp 2 -- Bảng số liệu và công thức]}
+
+\subsection{[Bảng số liệu mẫu]}
+
+Tên bảng đặt phía trên bảng. Bảng~\ref{tab:mau1} minh họa cách trình bày bảng số liệu thiên văn học đen trắng chuẩn.
+
+\begin{table}[H]
+    \centering
+    \caption{[Tên bảng tổng hợp số liệu].}
+    \label{tab:mau1}
+    \renewcommand{\arraystretch}{1.28}
+    \begin{tabular}{@{}l c c c@{}}
+        \toprule
+        \textbf{Đại lượng} & \textbf{Ký hiệu} & \textbf{Giá trị tiêu biểu} & \textbf{Nguồn} \\
+        \midrule
+        Khối lượng Mặt Trời       & $M_\odot$       & $1{,}9885 \times 10^{30}\text{ kg}$ & \cite{nasa_sun} \\
+        Giới hạn Chandrasekhar    & $M_{\text{Ch}}$ & $\approx 1{,}4\,M_\odot$            & \cite{prialnik2000} \\
+        Ví dụ số liệu có sai số   & $M_{\text{NS}}$ & $2{,}35 \pm 0{,}17\,M_\odot$        & \cite{romani2022} \\
+        \bottomrule
+    \end{tabular}
+    \renewcommand{\arraystretch}{1.0}
+\end{table}
+
+\subsection{[Phương trình mẫu và tiểu mục cấp 4]}
+
+Các phương trình được căn giữa và đánh số theo chương ở lề phải, ví dụ phương trình cân bằng thủy tĩnh~\eqref{eq:canbang} và bước đầu của quá trình ba alpha~\eqref{eq:baalpha}:
+
+\begin{equation}
+    \frac{dP}{dr} = -\frac{G M(r)\rho(r)}{r^2}
+    \label{eq:canbang}
+\end{equation}
+
+\begin{equation}
+    {}^{4}\mathrm{He} + {}^{4}\mathrm{He} \longrightarrow {}^{8}\mathrm{Be}
+    \label{eq:baalpha}
+\end{equation}
+
+\tieumuc{a) [Tiểu mục cấp 4]}
+[Nội dung cho các ý chia nhỏ a), b), c) bên trong một mục cấp 3. Các tiểu mục này không hiển thị trong Mục lục.]
