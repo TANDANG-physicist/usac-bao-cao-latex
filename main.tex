@@ -1,0 +1,54 @@
+% ==========================================================================
+% MẪU BÁO CÁO THUYẾT TRÌNH CHUẨN — CLB THIÊN VĂN USAC
+% Khoa Vật lý – Vật lý Kỹ thuật, Trường ĐH KHTN, ĐHQG-HCM
+% Trình biên dịch: pdfLaTeX (TeX Live 2026). Xem thêm README.txt.
+% ==========================================================================
+\documentclass[12pt,a4paper]{report}
+\usepackage{usac_style}
+
+% --------------------------------------------------------------------------
+% 1. THÔNG TIN BÁO CÁO — CHỈNH SỬA TẠI ĐÂY
+% --------------------------------------------------------------------------
+\tenchude{[NHẬP TÊN CHỦ ĐỀ BÁO CÁO TẠI ĐÂY]}
+\tennhom{[X]}
+\tenmentor{[Họ và tên Mentor]}
+\diadiemthoigian{Thành phố Hồ Chí Minh, tháng [XX] năm [202X]}
+\duongdanlogo{images/usac_logo.jpg}
+
+% --------------------------------------------------------------------------
+% 2. NỘI DUNG BÁO CÁO
+% --------------------------------------------------------------------------
+\begin{document}
+
+% Trang bìa (không đánh số)
+\taotrangbia
+
+% Phần mở đầu (đánh số La Mã: i, ii, iii, iv)
+\usacstartfront
+\input{sections/00_thanh_vien}
+
+\clearpage
+\tableofcontents
+
+\clearpage
+\listoffigures
+
+% Nếu báo cáo không dùng bảng số liệu, thêm dấu % trước 2 dòng bên dưới:
+\clearpage
+\listoftables
+
+% Phần nội dung chính (đánh số Ả Rập bắt đầu từ 1)
+\usacstartmain
+\input{sections/01_loi_mo_dau}
+\input{sections/02_chuong_1}
+\input{sections/03_chuong_2}
+% Thêm chương mới: tạo file sections/04_chuong_3.tex rồi bỏ dấu % bên dưới:
+% \input{sections/04_chuong_3}
+
+\input{sections/04_loi_ket}
+
+% Tài liệu tham khảo (tự động lấy từ references.bib)
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}
